@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article."
-title: "Code for: Cardiovascular–kidney–metabolic staging without urine albumin testing in adults with diabetes: hidden albuminuria and cardiovascular mortality"
+title: "Code for: Hidden albuminuria and cardiovascular mortality in adults with diabetes staged without urine albumin testing: a multicohort study"
 authors:
   - family-names: Jing
     given-names: Saisai
@@ -8,6 +8,10 @@ authors:
     given-names: Lutong
   - family-names: Di
     given-names: Yupeng
+  - family-names: Wang
+    given-names: Chao
+  - family-names: E
+    given-names: Tianyu
   - family-names: Song
     given-names: Jiazhao
 license: MIT
