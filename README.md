@@ -2,7 +2,7 @@
 
 Analysis code for:
 
-> Jing S, Wen L, Di Y, Song J. Cardiovascular–kidney–metabolic staging without urine albumin testing in adults with diabetes: hidden albuminuria and cardiovascular mortality.
+> Jing S, Wen L, Di Y, Wang C, E T, Song J. Hidden albuminuria and cardiovascular mortality in adults with diabetes staged without urine albumin testing: a multicohort study.
 
 The study stages US adults in NHANES 1999–2018 with and without the urine albumin-to-creatinine ratio (UACR) under the 2026 AHA/ACC/ADA/ASN cardiovascular–kidney–metabolic (CKM) guideline, relates albuminuria hidden at stage 2 to cardiovascular mortality and treatment criteria in diabetes, emulates the measurement profiles of CHARLS, HRS, SHARE, and CLHLS in NHANES, and applies temporally validated UACR imputation models to those cohorts.
 
