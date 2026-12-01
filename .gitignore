@@ -1,0 +1,23 @@
+# Participant-level data must never be committed (data use agreements of NHANES, CHARLS, HRS, SHARE and CLHLS)
+data/raw/*
+data/derived/*
+!data/raw/.gitkeep
+!data/derived/.gitkeep
+*.csv
+!results/*.csv
+*.dta
+*.sav
+*.sas7bdat
+*.xpt
+*.dat
+# platform credentials used by the original extraction
+.mimicdb_token.json
+mimicdb_client.py
+extraction/nhanes_out/
+extraction/cohort_out/
+extraction/ckm_out/
+figures/*
+!figures/.gitkeep
+fonts/
+__pycache__/
+.DS_Store
