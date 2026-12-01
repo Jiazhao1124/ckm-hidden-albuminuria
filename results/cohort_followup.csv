@@ -1,0 +1,8 @@
+cohort,outcome,group,n,events,risk_pct,OR,lo,hi,p
+CHARLS 2015,incident CVD (self-report),Stage 0-1,2229,158,6.5,1.0,1.0,1.0,
+CHARLS 2015,incident CVD (self-report),Stage 2,3968,490,11.2,1.78,1.4,2.25,1.7112308766318944e-06
+CHARLS 2015,incident CVD (self-report),Stage 3,652,130,20.7,2.92,1.95,4.37,1.8364739862911722e-07
+HRS 2016,incident CVD (self-report),Stage 0-1,577,31,4.8,1.0,1.0,1.0,
+HRS 2016,incident CVD (self-report),Stage 2,1356,132,9.9,2.02,1.2,3.4,0.007706141693409463
+SHARE W6,incident CVD (self-report),Stage 0-1,6145,420,6.3,1.0,1.0,1.0,
+SHARE W6,incident CVD (self-report),Stage 2,6153,918,12.7,1.82,1.26,2.61,0.001322375241957529

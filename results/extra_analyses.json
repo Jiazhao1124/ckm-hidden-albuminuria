@@ -1,0 +1,423 @@
+{
+ "nhanes_flow": {
+  "adults_20plus_nonpregnant": 53540,
+  "aged_30_79": 40693,
+  "excl_age": 12847,
+  "missing": [
+   [
+    "eGFR",
+    4024
+   ],
+   [
+    "UACR",
+    474
+   ],
+   [
+    "HbA1c",
+    52
+   ],
+   [
+    "blood pressure",
+    1279
+   ],
+   [
+    "BMI",
+    337
+   ],
+   [
+    "total or HDL cholesterol",
+    17
+   ],
+   [
+    "CVD history",
+    0
+   ],
+   [
+    "smoking status",
+    23
+   ]
+  ],
+  "excl_weight0": 0,
+  "analytic": 34487,
+  "diabetes": 6429,
+  "mort_linked": 34420,
+  "cvd_free": 30724,
+  "diabetes_cvd_free": 4941,
+  "diabetes_cvdfree_linked_s2s3": 4934,
+  "cardiac_1999_2004": 8116,
+  "train_1999_2010": 19679,
+  "test_2011_2018": 14808,
+  "validation_50_79": 8453
+ },
+ "cohort_flow": {
+  "CHARLS 2015": {
+   "total": 21095,
+   "aged_50_79": 15893,
+   "blood_and_weight": 10473,
+   "complete": 9469,
+   "analytic": 9461,
+   "cvd_free": 7436,
+   "cvd_free_followed": 6849
+  },
+  "CHARLS 2011": {
+   "total": 17705,
+   "aged_50_79": 13142,
+   "blood_and_weight": 8816,
+   "complete": 7419,
+   "analytic": 7393,
+   "cvd_free": 6271,
+   "cvd_free_followed": 5270
+  },
+  "HRS 2016": {
+   "total": 20912,
+   "aged_50_79": 17017,
+   "blood_and_weight": 7497,
+   "complete": 2885,
+   "analytic": 2884,
+   "cvd_free": 2093,
+   "cvd_free_followed": 1945
+  },
+  "SHARE W6": {
+   "total": 68055,
+   "aged_50_79": 57112,
+   "blood_and_weight": 16067,
+   "complete": 15877,
+   "analytic": 15877,
+   "cvd_free": 13988,
+   "cvd_free_followed": 12304
+  },
+  "CLHLS 2011": {
+   "total": 9765,
+   "aged_65plus": 9679,
+   "questionnaire_complete": 5343,
+   "vital_status_known": 5343,
+   "deaths": 1610
+  }
+ },
+ "hidden_chars": {
+  "n_A1": 2768,
+  "n_A23": 776,
+  "rows": [
+   [
+    "Age, years",
+    53.3,
+    51.8
+   ],
+   [
+    "Women, %",
+    51.0,
+    44.2
+   ],
+   [
+    "HbA1c, %",
+    7.1,
+    8.2
+   ],
+   [
+    "Systolic blood pressure, mmHg",
+    124.5,
+    130.3
+   ],
+   [
+    "BMI, kg/m²",
+    33.2,
+    33.9
+   ],
+   [
+    "eGFR, mL/min/1.73 m²",
+    95.3,
+    96.8
+   ],
+   [
+    "Self-reported diabetes diagnosis, %",
+    73.3,
+    77.0
+   ],
+   [
+    "Glucose-lowering medication, %",
+    53.3,
+    55.9
+   ],
+   [
+    "Antihypertensive medication, %",
+    42.0,
+    44.7
+   ],
+   [
+    "Lipid-lowering medication, %",
+    39.1,
+    32.7
+   ],
+   [
+    "Current smoking, %",
+    15.4,
+    18.1
+   ]
+  ],
+  "pct_egfr_ge60": 95.8,
+  "pct_egfr_ge90": 68.2
+ },
+ "hidden_subgroups": [
+  [
+   "All",
+   3544,
+   20.4,
+   18.7,
+   22.0
+  ],
+  [
+   "Age 30–49 y",
+   1120,
+   22.4,
+   19.4,
+   25.4
+  ],
+  [
+   "Age 50–64 y",
+   1829,
+   19.2,
+   16.4,
+   22.1
+  ],
+  [
+   "Age 65–79 y",
+   595,
+   19.3,
+   14.9,
+   23.8
+  ],
+  [
+   "Men",
+   1682,
+   22.6,
+   19.7,
+   25.4
+  ],
+  [
+   "Women",
+   1862,
+   18.1,
+   16.0,
+   20.3
+  ],
+  [
+   "Non-Hispanic White",
+   974,
+   17.6,
+   15.2,
+   19.9
+  ],
+  [
+   "Non-Hispanic Black",
+   864,
+   22.3,
+   19.8,
+   24.7
+  ],
+  [
+   "Hispanic",
+   1307,
+   26.5,
+   23.4,
+   29.5
+  ],
+  [
+   "Non-Hispanic Asian",
+   260,
+   17.2,
+   13.3,
+   21.0
+  ],
+  [
+   "HbA1c <7.0%",
+   1814,
+   14.5,
+   12.2,
+   16.7
+  ],
+  [
+   "HbA1c 7.0–8.9%",
+   1074,
+   21.1,
+   17.5,
+   24.8
+  ],
+  [
+   "HbA1c ≥9.0%",
+   656,
+   39.3,
+   34.6,
+   43.9
+  ],
+  [
+   "SBP <130 mmHg",
+   2173,
+   15.8,
+   13.8,
+   17.8
+  ],
+  [
+   "SBP ≥130 mmHg",
+   1371,
+   28.7,
+   25.7,
+   31.6
+  ],
+  [
+   "eGFR ≥90",
+   2344,
+   20.8,
+   18.5,
+   23.1
+  ],
+  [
+   "eGFR 60–89",
+   1093,
+   18.5,
+   15.3,
+   21.7
+  ],
+  [
+   "eGFR <60",
+   107,
+   29.7,
+   20.6,
+   38.7
+  ],
+  [
+   "BMI <30 kg/m²",
+   1429,
+   18.1,
+   15.6,
+   20.6
+  ],
+  [
+   "BMI ≥30 kg/m²",
+   2115,
+   21.6,
+   19.4,
+   23.8
+  ],
+  [
+   "Diagnosed diabetes",
+   2482,
+   21.4,
+   19.2,
+   23.5
+  ],
+  [
+   "No self-reported diagnosis",
+   895,
+   18.3,
+   14.9,
+   21.6
+  ],
+  [
+   "Diagnosis history missing",
+   167,
+   17.0,
+   11.5,
+   22.4
+  ],
+  [
+   "1999–2008",
+   1288,
+   22.4,
+   19.7,
+   25.2
+  ],
+  [
+   "2009–2018",
+   2256,
+   19.1,
+   17.1,
+   21.2
+  ]
+ ],
+ "robustness_diabetes": {
+  "death_model1": {
+   "g_alb": [
+    1.68,
+    1.14,
+    2.49
+   ],
+   "g_s3": [
+    2.44,
+    1.91,
+    3.12
+   ],
+   "n": 4934,
+   "events": 886
+  },
+  "death_model2": {
+   "g_alb": [
+    1.68,
+    1.14,
+    2.5
+   ],
+   "g_s3": [
+    1.78,
+    1.39,
+    2.28
+   ],
+   "n": 4934,
+   "events": 886
+  },
+  "death_landmark2y_model1": {
+   "g_alb": [
+    1.58,
+    1.05,
+    2.37
+   ],
+   "g_s3": [
+    2.39,
+    1.83,
+    3.12
+   ],
+   "n": 4472,
+   "events": 788
+  },
+  "death_cvd_model1": {
+   "g_alb": [
+    2.93,
+    1.53,
+    5.62
+   ],
+   "g_s3": [
+    3.09,
+    1.92,
+    4.98
+   ],
+   "n": 4934,
+   "events": 250
+  },
+  "death_cvd_model2": {
+   "g_alb": [
+    2.96,
+    1.44,
+    6.05
+   ],
+   "g_s3": [
+    1.97,
+    1.19,
+    3.26
+   ],
+   "n": 4934,
+   "events": 250
+  },
+  "death_cvd_landmark2y_model1": {
+   "g_alb": [
+    2.74,
+    1.37,
+    5.48
+   ],
+   "g_s3": [
+    2.93,
+    1.78,
+    4.8
+   ],
+   "n": 4472,
+   "events": 235
+  }
+ }
+}

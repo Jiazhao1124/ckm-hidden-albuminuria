@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Code for: Cardiovascular–kidney–metabolic staging without urine albumin testing in adults with diabetes: hidden albuminuria and cardiovascular mortality"
+authors:
+  - family-names: Jing
+    given-names: Saisai
+  - family-names: Wen
+    given-names: Lutong
+  - family-names: Di
+    given-names: Yupeng
+  - family-names: Song
+    given-names: Jiazhao
+license: MIT
+repository-code: "https://github.com/Jiazhao1124/ckm-hidden-albuminuria"
+keywords: [cardiovascular-kidney-metabolic syndrome, albuminuria, UACR, diabetes, PREVENT, NHANES, CHARLS, HRS, SHARE, CLHLS, multiple imputation]

@@ -1,0 +1,49 @@
+{
+  "full_stage_mismatches": 0,
+  "full_dm_mismatches": 0,
+  "full_base_stage_mismatches": 0,
+  "full_base_dm_mismatches": 0,
+  "nouacr_stage_mismatches": 0,
+  "nouacr_dm_mismatches": 0,
+  "mortality_time_mismatches": 0,
+  "missing_prevent_cvdfree": 87,
+  "kidney_failure_without_cvd_stages": {
+    "3": 47
+  },
+  "a300_count": 3,
+  "hidden_n": 3544,
+  "hidden_alb_n": 776,
+  "hidden_prevalence": [
+    0.20368725262385073,
+    0.008529919936068367,
+    3544
+  ],
+  "diagnosis_missing": 167,
+  "missing_diag_alb_pct": 16.976942770946792,
+  "reference_A23_vs_stage3": {
+    "exp(coef)": 0.9493660193384185,
+    "exp(coef) lower 95%": 0.42743220207083177,
+    "exp(coef) upper 95%": 2.1086287703824347,
+    "p": 0.8984488830841696
+  },
+  "without_uacr_A23_vs_stage3": {
+    "exp(coef)": 1.5255225314697456,
+    "exp(coef) lower 95%": 0.781385785639578,
+    "exp(coef) upper 95%": 2.9783226631349473,
+    "p": 0.21598527337326226
+  },
+  "nouacr_profile_changed_by_masking": 0,
+  "hrs_profile_changed_by_masking": 0,
+  "share_profile_changed_by_masking": 0,
+  "clhls_profile_changed_by_masking": 0,
+  "fasting_2003_2018_all": [
+    0.021374030854814482,
+    0.001677295593640923,
+    12989
+  ],
+  "fasting_2003_2018_diabetes": [
+    0.028315397877484643,
+    0.0037147959257411997,
+    2682
+  ]
+}
